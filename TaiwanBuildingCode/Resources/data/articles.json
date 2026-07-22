@@ -1,0 +1,2287 @@
+{
+  "series": {
+    "title_zh": "室內裝修法規全圖解",
+    "title_en": "Taiwan Interior Renovation Law Illustrated",
+    "subtitle_zh": "視覺化解讀室內裝修、變更使用、公安申報與防火避難檢核",
+    "version": "1.0",
+    "language": "zh-TW",
+    "source": "建築物室內裝修管理辦法、建築物使用類組及變更使用辦法、建築物公共安全檢查相關公開法規",
+    "publisher": "Yu Shiung Jiang",
+    "total_articles": 224,
+    "chapters": 5
+  },
+  "chapters": [
+    {
+      "id": "01",
+      "title_zh": "室內裝修",
+      "title_en": "Interior Renovation Permit",
+      "intro": "室內裝修定義、申請流程、設計施工分工與常見違規。"
+    },
+    {
+      "id": "02",
+      "title_zh": "變更使用",
+      "title_en": "Change of Use",
+      "intro": "使用類組、用途變更、構造、防火避難與消防設備檢討。"
+    },
+    {
+      "id": "03",
+      "title_zh": "建築物公安申報",
+      "title_en": "Building Safety Inspection",
+      "intro": "建築物公共安全申報制度、場所類型與檢查重點。"
+    },
+    {
+      "id": "04",
+      "title_zh": "綜合交叉",
+      "title_en": "Integrated Review",
+      "intro": "室內裝修、變更使用、公安申報與消防避難交叉情境。"
+    },
+    {
+      "id": "05",
+      "title_zh": "公安申報",
+      "title_en": "Public Safety Report",
+      "intro": "公共安全檢查申報、檢查項目與管理責任。"
+    }
+  ],
+  "articles": [
+    {
+      "id": "01-001",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法 第3條",
+      "title_zh": "何謂室內裝修之法定定義",
+      "title_en": "B001",
+      "key_visual": "定義圖",
+      "summary": "圖解室內裝修的法定定義與基本判斷範圍。",
+      "filename": "B001"
+    },
+    {
+      "id": "01-002",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法 第3條",
+      "title_zh": "哪些行為不屬於室內裝修",
+      "title_en": "B002",
+      "key_visual": "對照圖",
+      "summary": "圖解壁紙、壁布、窗簾、家具、活動隔屏、地氈等不屬於室內裝修的項目。",
+      "filename": "B002"
+    },
+    {
+      "id": "01-003",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法 第3條",
+      "title_zh": "固定天花板裝修需申請示意",
+      "title_en": "B003",
+      "key_visual": "細部圖",
+      "summary": "圖解固著於構造體之天花板裝修屬室內裝修。",
+      "filename": "B003"
+    },
+    {
+      "id": "01-004",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法 第3條",
+      "title_zh": "分間牆變更屬室內裝修示意",
+      "title_en": "B004",
+      "key_visual": "對照圖",
+      "summary": "圖解分間牆之設置或變更屬室內裝修範圍。",
+      "filename": "B004"
+    },
+    {
+      "id": "01-005",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法 第3條",
+      "title_zh": "固定隔屏高度判斷示意",
+      "title_en": "B005",
+      "key_visual": "尺寸圖",
+      "summary": "圖解高度超過1.2公尺固定隔屏或兼作櫥櫃之隔屏裝修。",
+      "filename": "B005"
+    },
+    {
+      "id": "01-006",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法 申請程序",
+      "title_zh": "室內裝修合法申請流程",
+      "title_en": "B006",
+      "key_visual": "流程圖",
+      "summary": "圖解室內裝修從圖說審核到施工許可與竣工查驗的流程。",
+      "filename": "B006"
+    },
+    {
+      "id": "01-007",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法 施工許可",
+      "title_zh": "施工許可前不得施工",
+      "title_en": "B007",
+      "key_visual": "違規對照圖",
+      "summary": "圖解未領施工許可前不得進行室內裝修施工。",
+      "filename": "B007"
+    },
+    {
+      "id": "01-008",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法 合格證明",
+      "title_zh": "室內裝修合格證明示意",
+      "title_en": "B008",
+      "key_visual": "程序圖",
+      "summary": "圖解竣工查驗合格後取得室內裝修合格證明的概念。",
+      "filename": "B008"
+    },
+    {
+      "id": "01-009",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法 適用對象",
+      "title_zh": "供公眾使用建築物室內裝修申請義務",
+      "title_en": "B009",
+      "key_visual": "概念圖",
+      "summary": "圖解供公眾使用建築物進行室內裝修應申請審查許可。",
+      "filename": "B009"
+    },
+    {
+      "id": "01-010",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法 適用對象",
+      "title_zh": "非供公眾使用建築物之認定概念",
+      "title_en": "B010",
+      "key_visual": "概念圖",
+      "summary": "圖解部分非供公眾使用建築物亦可能屬應申請室內裝修之範圍。",
+      "filename": "B010"
+    },
+    {
+      "id": "01-011",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法 業別規定",
+      "title_zh": "室內裝修設計與施工業別分工",
+      "title_en": "B011",
+      "key_visual": "角色責任圖",
+      "summary": "圖解建築師、營造業與室內裝修業可從事之業務分工。",
+      "filename": "B011"
+    },
+    {
+      "id": "01-012",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法 申請文件",
+      "title_zh": "室內裝修申請文件關係圖",
+      "title_en": "B012",
+      "key_visual": "文件流程圖",
+      "summary": "圖解室內裝修申請時常見文件之間的關係。",
+      "filename": "B012"
+    },
+    {
+      "id": "01-013",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法 第33條",
+      "title_zh": "室內裝修與防火區劃關聯",
+      "title_en": "B013",
+      "key_visual": "關聯圖",
+      "summary": "圖解室內裝修案件與防火區劃檢討的關聯。",
+      "filename": "B013"
+    },
+    {
+      "id": "01-014",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法 第33條",
+      "title_zh": "第33條簡易案件適用概念",
+      "title_en": "B014",
+      "key_visual": "概念圖",
+      "summary": "圖解符合第33條條件之室內裝修案件適用概念。",
+      "filename": "B014"
+    },
+    {
+      "id": "01-015",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法 第33條",
+      "title_zh": "住宅裝修適用第33條示意",
+      "title_en": "B015",
+      "key_visual": "情境圖",
+      "summary": "圖解住宅用途室內裝修案件的第33條適用方向。",
+      "filename": "B015"
+    },
+    {
+      "id": "01-016",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法 第33條",
+      "title_zh": "裝修範圍內一小時防火區劃示意",
+      "title_en": "B016",
+      "key_visual": "剖面圖",
+      "summary": "圖解第33條要求之一小時以上防火時效區劃分隔概念。",
+      "filename": "B016"
+    },
+    {
+      "id": "01-017",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法 違規概念",
+      "title_zh": "室內裝修常見違規樣態總覽",
+      "title_en": "B017",
+      "key_visual": "總覽圖",
+      "summary": "圖解未申請先施工、任意拆牆、未查驗即使用等常見違規。",
+      "filename": "B017"
+    },
+    {
+      "id": "01-018",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法 申請程序",
+      "title_zh": "室內裝修申請前後合法狀態對照",
+      "title_en": "B018",
+      "key_visual": "時間軸圖",
+      "summary": "圖解申請前、施工中、完工後合法程序狀態。",
+      "filename": "B018"
+    },
+    {
+      "id": "01-019",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法 圖說審查",
+      "title_zh": "室內裝修圖說審查概念",
+      "title_en": "B019",
+      "key_visual": "流程圖",
+      "summary": "圖解室內裝修圖說送審與審查機制的基本概念。",
+      "filename": "B019"
+    },
+    {
+      "id": "01-020",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法 總覽",
+      "title_zh": "室內裝修入門總覽圖",
+      "title_en": "B020",
+      "key_visual": "總覽資訊圖",
+      "summary": "圖解室內裝修法規之定義、適用對象、申請流程與常見違規。",
+      "filename": "B020"
+    },
+    {
+      "id": "02-001",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法 第2條",
+      "title_zh": "建築物應依核定使用類組使用",
+      "title_en": "B021",
+      "key_visual": "概念圖",
+      "summary": "圖解建築物應依核定之使用類組使用的基本概念。",
+      "filename": "B021"
+    },
+    {
+      "id": "02-002",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法 第2條附表一",
+      "title_zh": "使用類別與組別概念圖",
+      "title_en": "B022",
+      "key_visual": "制度圖",
+      "summary": "圖解建築物使用類別、組別與定義之基本架構。",
+      "filename": "B022"
+    },
+    {
+      "id": "02-003",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法 第2條附表二",
+      "title_zh": "使用項目舉例判讀示意",
+      "title_en": "B023",
+      "key_visual": "對照圖",
+      "summary": "圖解附表二建築物使用項目舉例的判讀方向。",
+      "filename": "B023"
+    },
+    {
+      "id": "02-004",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "變更使用執照申請情境",
+      "title_en": "B024",
+      "key_visual": "情境圖",
+      "summary": "圖解建築物用途改變時可能需申請變更使用執照。",
+      "filename": "B024"
+    },
+    {
+      "id": "02-005",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法 制度概念",
+      "title_zh": "使用類組變更與用途變更差異",
+      "title_en": "B025",
+      "key_visual": "對照圖",
+      "summary": "圖解使用類組變更與一般用途調整之差異。",
+      "filename": "B025"
+    },
+    {
+      "id": "02-006",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "主要構造變更需申請示意",
+      "title_en": "B026",
+      "key_visual": "剖面圖",
+      "summary": "圖解主要構造變更屬應申請變更使用的重要情形之一。",
+      "filename": "B026"
+    },
+    {
+      "id": "02-007",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "防火區劃變更需申請示意",
+      "title_en": "B027",
+      "key_visual": "對照圖",
+      "summary": "圖解防火區劃變更屬應申請變更使用的重要情形之一。",
+      "filename": "B027"
+    },
+    {
+      "id": "02-008",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "防火避難設施變更需申請示意",
+      "title_en": "B028",
+      "key_visual": "對照圖",
+      "summary": "圖解防火避難設施變更時應檢討變更使用。",
+      "filename": "B028"
+    },
+    {
+      "id": "02-009",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "消防設備變更需申請示意",
+      "title_en": "B029",
+      "key_visual": "系統圖",
+      "summary": "圖解消防設備與原核定使用不合時應申請變更使用。",
+      "filename": "B029"
+    },
+    {
+      "id": "02-010",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "停車空間變更需申請示意",
+      "title_en": "B030",
+      "key_visual": "對照圖",
+      "summary": "圖解停車空間與原核定使用不合時應申請變更使用。",
+      "filename": "B030"
+    },
+    {
+      "id": "02-011",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法 附表三",
+      "title_zh": "附表三變更使用原則表概念",
+      "title_en": "B031",
+      "key_visual": "制度圖",
+      "summary": "圖解附表三變更使用原則表的用途與判讀方向。",
+      "filename": "B031"
+    },
+    {
+      "id": "02-012",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法 附表四",
+      "title_zh": "附表四檢討標準表概念",
+      "title_en": "B032",
+      "key_visual": "制度圖",
+      "summary": "圖解附表四各類組檢討標準表的用途。",
+      "filename": "B032"
+    },
+    {
+      "id": "02-013",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法 附表五",
+      "title_zh": "主從用途關係表概念",
+      "title_en": "B033",
+      "key_visual": "關聯圖",
+      "summary": "圖解建築物主用途與從用途關係之判讀概念。",
+      "filename": "B033"
+    },
+    {
+      "id": "02-014",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "變更使用前後法律狀態對照",
+      "title_en": "B034",
+      "key_visual": "對照圖",
+      "summary": "圖解變更使用核准前後的法律狀態差異。",
+      "filename": "B034"
+    },
+    {
+      "id": "02-015",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法 總覽",
+      "title_zh": "變更使用入門總覽圖",
+      "title_en": "B035",
+      "key_visual": "總覽資訊圖",
+      "summary": "圖解使用類組、附表、應申請情形與常見判讀。",
+      "filename": "B035"
+    },
+    {
+      "id": "03-001",
+      "chapter": "03",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "建築物公共安全檢查申報制度總覽",
+      "title_en": "B036",
+      "key_visual": "總覽圖",
+      "summary": "圖解建築物公共安全檢查簽證及申報制度的核心架構。",
+      "filename": "B036"
+    },
+    {
+      "id": "03-002",
+      "chapter": "03",
+      "article_no": "建築物公共安全檢查簽證及申報辦法 適用對象",
+      "title_zh": "哪些建築物應辦理公安申報",
+      "title_en": "B037",
+      "key_visual": "概念圖",
+      "summary": "圖解供公眾使用及特定非供公眾使用建築物應辦理公安申報。",
+      "filename": "B037"
+    },
+    {
+      "id": "03-003",
+      "chapter": "03",
+      "article_no": "建築物公共安全檢查簽證及申報辦法 申報概念",
+      "title_zh": "停歇業場所仍應申報示意",
+      "title_en": "B038",
+      "key_visual": "情境圖",
+      "summary": "圖解停業或歇業場所仍應持續辦理公安申報。",
+      "filename": "B038"
+    },
+    {
+      "id": "03-004",
+      "chapter": "03",
+      "article_no": "建築物公共安全檢查簽證及申報辦法 申報人",
+      "title_zh": "公安申報責任主體示意",
+      "title_en": "B039",
+      "key_visual": "角色責任圖",
+      "summary": "圖解所有權人、使用人與專業檢查人之責任關係。",
+      "filename": "B039"
+    },
+    {
+      "id": "03-005",
+      "chapter": "03",
+      "article_no": "建築物公共安全檢查簽證及申報辦法 定義",
+      "title_zh": "標準檢查與評估檢查差異",
+      "title_en": "B040",
+      "key_visual": "對照圖",
+      "summary": "圖解標準檢查與評估檢查兩種制度之差異。",
+      "filename": "B040"
+    },
+    {
+      "id": "03-006",
+      "chapter": "03",
+      "article_no": "建築物公共安全檢查簽證及申報辦法 申報文件",
+      "title_zh": "公安申報文件關係圖",
+      "title_en": "B041",
+      "key_visual": "文件流程圖",
+      "summary": "圖解申報書、檢查報告書、改善計畫書與認可證影本之關係。",
+      "filename": "B041"
+    },
+    {
+      "id": "03-007",
+      "chapter": "03",
+      "article_no": "建築物公共安全檢查簽證及申報辦法 申報程序",
+      "title_zh": "公安申報合法流程",
+      "title_en": "B042",
+      "key_visual": "流程圖",
+      "summary": "圖解從委託檢查、簽證到送件申報之完整流程。",
+      "filename": "B042"
+    },
+    {
+      "id": "03-008",
+      "chapter": "03",
+      "article_no": "建築物公共安全檢查簽證及申報辦法 標準檢查",
+      "title_zh": "防火避難設施檢查概念",
+      "title_en": "B043",
+      "key_visual": "場景圖",
+      "summary": "圖解公安申報中防火避難設施檢查的基本概念。",
+      "filename": "B043"
+    },
+    {
+      "id": "03-009",
+      "chapter": "03",
+      "article_no": "建築物公共安全檢查簽證及申報辦法 標準檢查",
+      "title_zh": "裝修材料檢查概念",
+      "title_en": "B044",
+      "key_visual": "細部圖",
+      "summary": "圖解公安申報中裝修材料檢查的基本概念。",
+      "filename": "B044"
+    },
+    {
+      "id": "03-010",
+      "chapter": "03",
+      "article_no": "建築物公共安全檢查簽證及申報辦法 標準檢查",
+      "title_zh": "避難層出入口檢查示意",
+      "title_en": "B045",
+      "key_visual": "場景圖",
+      "summary": "圖解避難層出入口是否暢通及合法的重要檢查點。",
+      "filename": "B045"
+    },
+    {
+      "id": "03-011",
+      "chapter": "03",
+      "article_no": "建築物公共安全檢查簽證及申報辦法 常見缺失",
+      "title_zh": "公安申報常見缺失總覽",
+      "title_en": "B046",
+      "key_visual": "總覽圖",
+      "summary": "圖解公安申報常見缺失如逃生動線阻塞、裝修不符、區劃破壞等。",
+      "filename": "B046"
+    },
+    {
+      "id": "03-012",
+      "chapter": "03",
+      "article_no": "建築法第91條相關概念",
+      "title_zh": "未依規定申報之罰則概念",
+      "title_en": "B047",
+      "key_visual": "罰則圖",
+      "summary": "圖解未依規定辦理公安申報可能受罰並限期改善或補辦。",
+      "filename": "B047"
+    },
+    {
+      "id": "03-013",
+      "chapter": "03",
+      "article_no": "建築物公共安全檢查簽證及申報辦法 改善程序",
+      "title_zh": "公安缺失改善流程",
+      "title_en": "B048",
+      "key_visual": "流程圖",
+      "summary": "圖解檢查發現缺失後，提出改善計畫與改善完成之流程。",
+      "filename": "B048"
+    },
+    {
+      "id": "03-014",
+      "chapter": "03",
+      "article_no": "室內裝修與公安申報交叉概念",
+      "title_zh": "室內裝修與公安申報關聯圖",
+      "title_en": "B049",
+      "key_visual": "關聯圖",
+      "summary": "圖解室內裝修合法與否會影響公安檢查與申報結果。",
+      "filename": "B049"
+    },
+    {
+      "id": "03-015",
+      "chapter": "03",
+      "article_no": "第二類法規總覽",
+      "title_zh": "第二類法規入門總覽圖",
+      "title_en": "B050",
+      "key_visual": "總覽資訊圖",
+      "summary": "圖解室內裝修、變更使用、公安申報三大制度的整體關係。",
+      "filename": "B050"
+    },
+    {
+      "id": "01-021",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法 業別登記概念",
+      "title_zh": "室內裝修業登記制度總覽",
+      "title_en": "B051",
+      "key_visual": "總覽圖",
+      "summary": "圖解室內裝修業之設立、登記與合法執業基本架構。",
+      "filename": "B051"
+    },
+    {
+      "id": "01-022",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法 業別概念",
+      "title_zh": "室內裝修業與一般裝潢差異",
+      "title_en": "B052",
+      "key_visual": "對照圖",
+      "summary": "圖解法規上的室內裝修業與一般裝潢概念差異。",
+      "filename": "B052"
+    },
+    {
+      "id": "01-023",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法 專業技術人員",
+      "title_zh": "專業技術人員配置概念",
+      "title_en": "B053",
+      "key_visual": "角色責任圖",
+      "summary": "圖解室內裝修業執業需配置專業技術人員的基本概念。",
+      "filename": "B053"
+    },
+    {
+      "id": "01-024",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法 登記程序",
+      "title_zh": "室內裝修業申請流程",
+      "title_en": "B054",
+      "key_visual": "流程圖",
+      "summary": "圖解室內裝修業從公司設立到領得登記證之流程。",
+      "filename": "B054"
+    },
+    {
+      "id": "01-025",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法 專技人員登記",
+      "title_zh": "室內裝修專業技術人員登記證概念",
+      "title_en": "B055",
+      "key_visual": "文件概念圖",
+      "summary": "圖解專業技術人員登記證在室內裝修管理上的角色。",
+      "filename": "B055"
+    },
+    {
+      "id": "01-026",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法 業者登記",
+      "title_zh": "室內裝修業登記證概念",
+      "title_en": "B056",
+      "key_visual": "文件概念圖",
+      "summary": "圖解室內裝修業登記證與合法承攬業務之關係。",
+      "filename": "B056"
+    },
+    {
+      "id": "01-027",
+      "chapter": "01",
+      "article_no": "室內裝修業資訊查詢概念",
+      "title_zh": "合法室內裝修公司查詢概念",
+      "title_en": "B057",
+      "key_visual": "流程圖",
+      "summary": "圖解如何查詢合法室內裝修業與專業技術人員資訊。",
+      "filename": "B057"
+    },
+    {
+      "id": "01-028",
+      "chapter": "01",
+      "article_no": "室內裝修業名稱概念",
+      "title_zh": "室內裝修業名稱標示概念",
+      "title_en": "B058",
+      "key_visual": "概念圖",
+      "summary": "圖解室內裝修業名稱與營業識別之管理概念。",
+      "filename": "B058"
+    },
+    {
+      "id": "01-029",
+      "chapter": "01",
+      "article_no": "室內裝修業變更登記概念",
+      "title_zh": "室內裝修業變更登記概念",
+      "title_en": "B059",
+      "key_visual": "流程圖",
+      "summary": "圖解室內裝修業登記事項變更時的管理方向。",
+      "filename": "B059"
+    },
+    {
+      "id": "01-030",
+      "chapter": "01",
+      "article_no": "室內裝修業換證概念",
+      "title_zh": "室內裝修業換證概念",
+      "title_en": "B060",
+      "key_visual": "時間軸圖",
+      "summary": "圖解室內裝修業登記證屆期換證與持續合法執業概念。",
+      "filename": "B060"
+    },
+    {
+      "id": "01-031",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法 適用概念",
+      "title_zh": "六層以上集合住宅裝修申請概念",
+      "title_en": "B061",
+      "key_visual": "情境圖",
+      "summary": "圖解六層以上集合住宅室內裝修常涉及申請管理的概念。",
+      "filename": "B061"
+    },
+    {
+      "id": "01-032",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法 程序概念",
+      "title_zh": "住戶自行裝修與合法申請差異",
+      "title_en": "B062",
+      "key_visual": "對照圖",
+      "summary": "圖解住戶自行找工班施工與合法申請室內裝修的差異。",
+      "filename": "B062"
+    },
+    {
+      "id": "01-033",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法 第3條概念",
+      "title_zh": "拆除非承重牆仍需判斷室內裝修示意",
+      "title_en": "B063",
+      "key_visual": "剖面圖",
+      "summary": "圖解拆除非承重分間牆仍可能屬室內裝修管理範圍。",
+      "filename": "B063"
+    },
+    {
+      "id": "01-034",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法 第3條概念",
+      "title_zh": "固定櫥櫃與隔屏界線示意",
+      "title_en": "B064",
+      "key_visual": "對照圖",
+      "summary": "圖解固定櫥櫃與兼作櫥櫃之固定隔屏判斷方向。",
+      "filename": "B064"
+    },
+    {
+      "id": "01-035",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法 第3條",
+      "title_zh": "活動隔屏不屬室內裝修示意",
+      "title_en": "B065",
+      "key_visual": "對照圖",
+      "summary": "圖解活動隔屏一般不屬室內裝修的判斷方向。",
+      "filename": "B065"
+    },
+    {
+      "id": "02-016",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法 多種使用類組概念",
+      "title_zh": "同一使用單元多種使用類組概念",
+      "title_en": "B066",
+      "key_visual": "制度圖",
+      "summary": "圖解同一使用單元內申請變更為多種使用類組之檢討方向。",
+      "filename": "B066"
+    },
+    {
+      "id": "02-017",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法 附表五概念",
+      "title_zh": "主用途與從屬用途面積限制概念",
+      "title_en": "B067",
+      "key_visual": "尺寸圖",
+      "summary": "圖解主用途與從屬用途的面積關係與判斷方向。",
+      "filename": "B067"
+    },
+    {
+      "id": "02-018",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法 附表五概念",
+      "title_zh": "主從用途所有權一致概念",
+      "title_en": "B068",
+      "key_visual": "關聯圖",
+      "summary": "圖解從屬用途範圍所有權應與主用途相同之概念。",
+      "filename": "B068"
+    },
+    {
+      "id": "02-019",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "店面改餐飲空間變更使用示意",
+      "title_en": "B069",
+      "key_visual": "情境圖",
+      "summary": "圖解一般店面改為餐飲空間時的變更使用檢討方向。",
+      "filename": "B069"
+    },
+    {
+      "id": "02-020",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "住宅改辦公空間變更使用示意",
+      "title_en": "B070",
+      "key_visual": "情境圖",
+      "summary": "圖解住宅改作辦公空間時的變更使用檢討方向。",
+      "filename": "B070"
+    },
+    {
+      "id": "02-021",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法 類組判讀概念",
+      "title_zh": "補習班與一般辦公用途差異",
+      "title_en": "B071",
+      "key_visual": "對照圖",
+      "summary": "圖解補習班用途與一般辦公服務用途之差異。",
+      "filename": "B071"
+    },
+    {
+      "id": "02-022",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法 類組判讀概念",
+      "title_zh": "倉儲與零售用途差異示意",
+      "title_en": "B072",
+      "key_visual": "對照圖",
+      "summary": "圖解倉儲使用與零售使用在類組判讀上的差異。",
+      "filename": "B072"
+    },
+    {
+      "id": "02-023",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法 類組判讀概念",
+      "title_zh": "民宿與住宅用途差異示意",
+      "title_en": "B073",
+      "key_visual": "對照圖",
+      "summary": "圖解民宿或住宿用途與一般住宅用途之差異。",
+      "filename": "B073"
+    },
+    {
+      "id": "02-024",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法 類組判讀概念",
+      "title_zh": "健身房與一般商業空間差異",
+      "title_en": "B074",
+      "key_visual": "對照圖",
+      "summary": "圖解健身房用途與一般商業空間之使用類組差異。",
+      "filename": "B074"
+    },
+    {
+      "id": "02-025",
+      "chapter": "02",
+      "article_no": "變更使用與室內裝修交叉概念",
+      "title_zh": "變更使用與室內裝修先後關係",
+      "title_en": "B075",
+      "key_visual": "關聯流程圖",
+      "summary": "圖解變更使用案件常與室內裝修送審互相關聯。",
+      "filename": "B075"
+    },
+    {
+      "id": "02-026",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法 違規概念",
+      "title_zh": "未申請變更使用先營業風險",
+      "title_en": "B076",
+      "key_visual": "違規圖",
+      "summary": "圖解未核准變更使用即先營業或先使用的法律風險。",
+      "filename": "B076"
+    },
+    {
+      "id": "02-027",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法 附表四概念",
+      "title_zh": "變更使用檢討項目總覽",
+      "title_en": "B077",
+      "key_visual": "總覽圖",
+      "summary": "圖解變更使用常見檢討項目總覽。",
+      "filename": "B077"
+    },
+    {
+      "id": "02-028",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法 附表判讀概念",
+      "title_zh": "樓地板面積與使用類組判讀關聯",
+      "title_en": "B078",
+      "key_visual": "尺寸圖",
+      "summary": "圖解樓地板面積在某些使用類組判讀上的重要性。",
+      "filename": "B078"
+    },
+    {
+      "id": "02-029",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法 附表判讀概念",
+      "title_zh": "使用類組查詢與附表比對概念",
+      "title_en": "B079",
+      "key_visual": "流程圖",
+      "summary": "圖解從實際用途查找對應使用類組與附表資料的方式。",
+      "filename": "B079"
+    },
+    {
+      "id": "02-030",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法 第二批總覽",
+      "title_zh": "變更使用第二批總覽圖",
+      "title_en": "B080",
+      "key_visual": "總覽資訊圖",
+      "summary": "圖解變更使用案例、主從用途、檢討項目與違規風險。",
+      "filename": "B080"
+    },
+    {
+      "id": "03-016",
+      "chapter": "03",
+      "article_no": "建築物公共安全檢查簽證及申報辦法 專業機構與人員",
+      "title_zh": "專業機構與專業檢查人差異",
+      "title_en": "B081",
+      "key_visual": "對照圖",
+      "summary": "圖解公安申報中專業機構與專業檢查人之角色差異。",
+      "filename": "B081"
+    },
+    {
+      "id": "03-017",
+      "chapter": "03",
+      "article_no": "建築物公共安全檢查簽證及申報辦法 申報程序",
+      "title_zh": "委託專業機構辦理申報流程",
+      "title_en": "B082",
+      "key_visual": "流程圖",
+      "summary": "圖解委託專業機構辦理公安檢查與申報的流程。",
+      "filename": "B082"
+    },
+    {
+      "id": "03-018",
+      "chapter": "03",
+      "article_no": "建築物公共安全檢查簽證及申報辦法 檢查程序",
+      "title_zh": "專業檢查人現場檢查情境",
+      "title_en": "B083",
+      "key_visual": "情境圖",
+      "summary": "圖解專業檢查人在現場執行公安檢查的基本情境。",
+      "filename": "B083"
+    },
+    {
+      "id": "03-019",
+      "chapter": "03",
+      "article_no": "建築物公共安全檢查簽證及申報辦法 報告書",
+      "title_zh": "公安檢查報告書結構示意",
+      "title_en": "B084",
+      "key_visual": "文件結構圖",
+      "summary": "圖解公安檢查報告書的基本文件結構。",
+      "filename": "B084"
+    },
+    {
+      "id": "03-020",
+      "chapter": "03",
+      "article_no": "建築物公共安全檢查簽證及申報辦法 改善計畫書",
+      "title_zh": "標準檢查改善計畫書概念",
+      "title_en": "B085",
+      "key_visual": "文件概念圖",
+      "summary": "圖解標準檢查改善計畫書在公安申報中的角色。",
+      "filename": "B085"
+    },
+    {
+      "id": "03-021",
+      "chapter": "03",
+      "article_no": "建築物公共安全檢查簽證及申報辦法 認可證附件",
+      "title_zh": "認可證影本附件概念",
+      "title_en": "B086",
+      "key_visual": "文件圖",
+      "summary": "圖解專業機構或專業人員認可證影本作為申報附件的概念。",
+      "filename": "B086"
+    },
+    {
+      "id": "03-022",
+      "chapter": "03",
+      "article_no": "建築物公共安全檢查簽證及申報辦法 適用類組概念",
+      "title_zh": "A類B類D類場所申報概念",
+      "title_en": "B087",
+      "key_visual": "概念圖",
+      "summary": "圖解部分高風險使用類組場所辦理公安申報的概念。",
+      "filename": "B087"
+    },
+    {
+      "id": "03-023",
+      "chapter": "03",
+      "article_no": "建築物公共安全檢查簽證及申報辦法 適用類組概念",
+      "title_zh": "H1住宿類場所申報概念",
+      "title_en": "B088",
+      "key_visual": "概念圖",
+      "summary": "圖解H1住宿類場所涉及公安申報之概念。",
+      "filename": "B088"
+    },
+    {
+      "id": "03-024",
+      "chapter": "03",
+      "article_no": "建築物公共安全檢查簽證及申報辦法 面積概念",
+      "title_zh": "一千平方公尺以上申報面積概念",
+      "title_en": "B089",
+      "key_visual": "尺寸圖",
+      "summary": "圖解部分類組建築物樓地板面積累計達一千平方公尺以上時之申報概念。",
+      "filename": "B089"
+    },
+    {
+      "id": "03-025",
+      "chapter": "03",
+      "article_no": "建築物公共安全檢查簽證及申報辦法 常見缺失",
+      "title_zh": "逃生動線阻塞缺失示意",
+      "title_en": "B090",
+      "key_visual": "違規圖",
+      "summary": "圖解逃生動線阻塞是公安檢查常見缺失。",
+      "filename": "B090"
+    },
+    {
+      "id": "03-026",
+      "chapter": "03",
+      "article_no": "建築物公共安全檢查簽證及申報辦法 常見缺失",
+      "title_zh": "防火門遭固定開啟缺失示意",
+      "title_en": "B091",
+      "key_visual": "違規圖",
+      "summary": "圖解防火門遭固定開啟是公安檢查常見缺失。",
+      "filename": "B091"
+    },
+    {
+      "id": "03-027",
+      "chapter": "03",
+      "article_no": "建築物公共安全檢查簽證及申報辦法 常見缺失",
+      "title_zh": "防火區劃破壞缺失示意",
+      "title_en": "B092",
+      "key_visual": "剖面圖",
+      "summary": "圖解防火區劃遭破壞是公安檢查常見缺失。",
+      "filename": "B092"
+    },
+    {
+      "id": "03-028",
+      "chapter": "03",
+      "article_no": "公安檢查與室內裝修交叉概念",
+      "title_zh": "裝修不符原核准狀態示意",
+      "title_en": "B093",
+      "key_visual": "對照圖",
+      "summary": "圖解現場裝修與原核准狀態不符時可能影響公安檢查。",
+      "filename": "B093"
+    },
+    {
+      "id": "03-029",
+      "chapter": "03",
+      "article_no": "建築物公共安全檢查簽證及申報辦法 制度概念",
+      "title_zh": "未申報與已申報狀態對照",
+      "title_en": "B094",
+      "key_visual": "對照圖",
+      "summary": "圖解未申報與依法申報完成之建築物管理狀態差異。",
+      "filename": "B094"
+    },
+    {
+      "id": "03-030",
+      "chapter": "03",
+      "article_no": "建築物公共安全檢查簽證及申報辦法 改善管理",
+      "title_zh": "申報後仍須持續改善管理概念",
+      "title_en": "B095",
+      "key_visual": "時間軸圖",
+      "summary": "圖解完成申報後仍需持續維持公共安全狀態。",
+      "filename": "B095"
+    },
+    {
+      "id": "03-031",
+      "chapter": "03",
+      "article_no": "公安申報制度比較概念",
+      "title_zh": "公安申報與消防設備檢修差異",
+      "title_en": "B096",
+      "key_visual": "對照圖",
+      "summary": "圖解公安申報與消防設備檢修申報為不同制度。",
+      "filename": "B096"
+    },
+    {
+      "id": "03-032",
+      "chapter": "03",
+      "article_no": "建築物公共安全檢查簽證及申報辦法 第二批總覽",
+      "title_zh": "公安申報第二批總覽圖",
+      "title_en": "B097",
+      "key_visual": "總覽資訊圖",
+      "summary": "圖解公安申報的專業角色、文件、缺失與改善制度。",
+      "filename": "B097"
+    },
+    {
+      "id": "04-001",
+      "chapter": "04",
+      "article_no": "第二類整合流程概念",
+      "title_zh": "室內裝修 變更使用 公安申報流程整合圖",
+      "title_en": "B098",
+      "key_visual": "整合流程圖",
+      "summary": "圖解室內裝修、變更使用與公安申報三制度在案件中的整合流程。",
+      "filename": "B098"
+    },
+    {
+      "id": "04-002",
+      "chapter": "04",
+      "article_no": "第二類相關法規 綜合違規概念",
+      "title_zh": "第二類常見錯誤總覽",
+      "title_en": "B099",
+      "key_visual": "總覽圖",
+      "summary": "圖解室內裝修、變更使用、公安申報最常見的錯誤。",
+      "filename": "B099"
+    },
+    {
+      "id": "04-003",
+      "chapter": "04",
+      "article_no": "第二類完整總覽",
+      "title_zh": "第二類完整地圖總覽圖",
+      "title_en": "B100",
+      "key_visual": "總覽資訊圖",
+      "summary": "圖解第二類100題的整體學習地圖與制度架構。",
+      "filename": "B100"
+    },
+    {
+      "id": "01-036",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "室內裝修前用途與圖說核對概念",
+      "title_en": "B101",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解室內裝修前用途與圖說核對概念的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B101"
+    },
+    {
+      "id": "01-037",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "室內裝修施工區域界定示意",
+      "title_en": "B102",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解室內裝修施工區域界定示意的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B102"
+    },
+    {
+      "id": "01-038",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "天花板管線調整與裝修判斷",
+      "title_en": "B103",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解天花板管線調整與裝修判斷的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B103"
+    },
+    {
+      "id": "01-039",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "牆面裝修材料選用檢討",
+      "title_en": "B104",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解牆面裝修材料選用檢討的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B104"
+    },
+    {
+      "id": "01-040",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "地坪更新與室內裝修界線",
+      "title_en": "B105",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解地坪更新與室內裝修界線的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B105"
+    },
+    {
+      "id": "01-041",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "既有隔間保留與新增隔間差異",
+      "title_en": "B106",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解既有隔間保留與新增隔間差異的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B106"
+    },
+    {
+      "id": "01-042",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "裝修施工告示與現場管理概念",
+      "title_en": "B107",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解裝修施工告示與現場管理概念的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B107"
+    },
+    {
+      "id": "01-043",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "裝修期間公共走道維持暢通",
+      "title_en": "B108",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解裝修期間公共走道維持暢通的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B108"
+    },
+    {
+      "id": "01-044",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "竣工查驗前不得任意使用示意",
+      "title_en": "B109",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解竣工查驗前不得任意使用示意的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B109"
+    },
+    {
+      "id": "01-045",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "室內裝修合格證明保存概念",
+      "title_en": "B110",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解室內裝修合格證明保存概念的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B110"
+    },
+    {
+      "id": "01-046",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "裝修後再變更用途風險示意",
+      "title_en": "B111",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解裝修後再變更用途風險示意的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B111"
+    },
+    {
+      "id": "01-047",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "住商混合空間裝修判斷概念",
+      "title_en": "B112",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解住商混合空間裝修判斷概念的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B112"
+    },
+    {
+      "id": "01-048",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "集合住宅管理委員會與裝修申請關係",
+      "title_en": "B113",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解集合住宅管理委員會與裝修申請關係的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B113"
+    },
+    {
+      "id": "01-049",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "室內裝修契約與法規責任分流",
+      "title_en": "B114",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解室內裝修契約與法規責任分流的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B114"
+    },
+    {
+      "id": "01-050",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "材料進場與合格文件核對",
+      "title_en": "B115",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解材料進場與合格文件核對的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B115"
+    },
+    {
+      "id": "01-051",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "裝修圖說變更需重新確認",
+      "title_en": "B116",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解裝修圖說變更需重新確認的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B116"
+    },
+    {
+      "id": "01-052",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "室內裝修施工照片紀錄概念",
+      "title_en": "B117",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解室內裝修施工照片紀錄概念的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B117"
+    },
+    {
+      "id": "01-053",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "裝修拆除工程安全管理示意",
+      "title_en": "B118",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解裝修拆除工程安全管理示意的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B118"
+    },
+    {
+      "id": "01-054",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "消防撒水頭周邊裝修注意概念",
+      "title_en": "B119",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解消防撒水頭周邊裝修注意概念的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B119"
+    },
+    {
+      "id": "01-055",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "室內裝修章節總複習地圖",
+      "title_en": "B120",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解室內裝修章節總複習地圖的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B120"
+    },
+    {
+      "id": "01-056",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "小宅隔間調整申請判斷",
+      "title_en": "B121",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解小宅隔間調整申請判斷的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B121"
+    },
+    {
+      "id": "01-057",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "老屋翻修室內裝修申請",
+      "title_en": "B122",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解老屋翻修室內裝修申請的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B122"
+    },
+    {
+      "id": "01-058",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "辦公室裝修送審概念",
+      "title_en": "B123",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解辦公室裝修送審概念的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B123"
+    },
+    {
+      "id": "01-059",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "店面內部裝修申請概念",
+      "title_en": "B124",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解店面內部裝修申請概念的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B124"
+    },
+    {
+      "id": "01-060",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "餐飲店天花板裝修檢討",
+      "title_en": "B125",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解餐飲店天花板裝修檢討的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B125"
+    },
+    {
+      "id": "01-061",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "補習班教室裝修檢討",
+      "title_en": "B126",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解補習班教室裝修檢討的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B126"
+    },
+    {
+      "id": "01-062",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "醫療診所裝修申請概念",
+      "title_en": "B127",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解醫療診所裝修申請概念的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B127"
+    },
+    {
+      "id": "01-063",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "旅館客房裝修管理概念",
+      "title_en": "B128",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解旅館客房裝修管理概念的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B128"
+    },
+    {
+      "id": "01-064",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "地下室裝修申請判斷",
+      "title_en": "B129",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解地下室裝修申請判斷的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B129"
+    },
+    {
+      "id": "01-065",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "夾層裝修判斷示意",
+      "title_en": "B130",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解夾層裝修判斷示意的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B130"
+    },
+    {
+      "id": "01-066",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "開放式辦公固定隔屏判斷",
+      "title_en": "B131",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解開放式辦公固定隔屏判斷的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B131"
+    },
+    {
+      "id": "01-067",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "固定展示櫃與裝修範圍",
+      "title_en": "B132",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解固定展示櫃與裝修範圍的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B132"
+    },
+    {
+      "id": "01-068",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "天花板防火材料文件概念",
+      "title_en": "B133",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解天花板防火材料文件概念的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B133"
+    },
+    {
+      "id": "01-069",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "牆面材料防火性能概念",
+      "title_en": "B134",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解牆面材料防火性能概念的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B134"
+    },
+    {
+      "id": "01-070",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "施工中消防設備保護概念",
+      "title_en": "B135",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解施工中消防設備保護概念的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B135"
+    },
+    {
+      "id": "01-071",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "施工期間鄰戶安全維護",
+      "title_en": "B136",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解施工期間鄰戶安全維護的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B136"
+    },
+    {
+      "id": "01-072",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "竣工查驗缺失改善流程",
+      "title_en": "B137",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解竣工查驗缺失改善流程的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B137"
+    },
+    {
+      "id": "01-073",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "合格證明後續使用管理",
+      "title_en": "B138",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解合格證明後續使用管理的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B138"
+    },
+    {
+      "id": "01-074",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "室內裝修文件移交概念",
+      "title_en": "B139",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解室內裝修文件移交概念的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B139"
+    },
+    {
+      "id": "01-075",
+      "chapter": "01",
+      "article_no": "建築物室內裝修管理辦法",
+      "title_zh": "室內裝修最終總覽",
+      "title_en": "B140",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解室內裝修最終總覽的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B140"
+    },
+    {
+      "id": "02-031",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "變更使用前現況調查概念",
+      "title_en": "B141",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解變更使用前現況調查概念的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B141"
+    },
+    {
+      "id": "02-032",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "使用執照用途欄位判讀示意",
+      "title_en": "B142",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解使用執照用途欄位判讀示意的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B142"
+    },
+    {
+      "id": "02-033",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "跨類組變更風險總覽",
+      "title_en": "B143",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解跨類組變更風險總覽的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B143"
+    },
+    {
+      "id": "02-034",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "同類組內調整仍需確認示意",
+      "title_en": "B144",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解同類組內調整仍需確認示意的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B144"
+    },
+    {
+      "id": "02-035",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "小型商店改美容服務示意",
+      "title_en": "B145",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解小型商店改美容服務示意的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B145"
+    },
+    {
+      "id": "02-036",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "辦公室改教學空間示意",
+      "title_en": "B146",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解辦公室改教學空間示意的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B146"
+    },
+    {
+      "id": "02-037",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "餐飲廚房新增排煙設備檢討",
+      "title_en": "B147",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解餐飲廚房新增排煙設備檢討的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B147"
+    },
+    {
+      "id": "02-038",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "地下室用途變更注意概念",
+      "title_en": "B148",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解地下室用途變更注意概念的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B148"
+    },
+    {
+      "id": "02-039",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "頂樓附屬空間使用變更概念",
+      "title_en": "B149",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解頂樓附屬空間使用變更概念的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B149"
+    },
+    {
+      "id": "02-040",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "夾層空間使用檢討示意",
+      "title_en": "B150",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解夾層空間使用檢討示意的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B150"
+    },
+    {
+      "id": "02-041",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "用途變更對停車需求影響",
+      "title_en": "B151",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解用途變更對停車需求影響的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B151"
+    },
+    {
+      "id": "02-042",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "用途變更對防火避難影響",
+      "title_en": "B152",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解用途變更對防火避難影響的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B152"
+    },
+    {
+      "id": "02-043",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "用途變更對消防設備影響",
+      "title_en": "B153",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解用途變更對消防設備影響的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B153"
+    },
+    {
+      "id": "02-044",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "主從用途比例判斷流程",
+      "title_en": "B154",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解主從用途比例判斷流程的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B154"
+    },
+    {
+      "id": "02-045",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "共有建築變更使用協調概念",
+      "title_en": "B155",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解共有建築變更使用協調概念的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B155"
+    },
+    {
+      "id": "02-046",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "租賃店面變更使用責任概念",
+      "title_en": "B156",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解租賃店面變更使用責任概念的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B156"
+    },
+    {
+      "id": "02-047",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "變更使用核准後現場一致性",
+      "title_en": "B157",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解變更使用核准後現場一致性的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B157"
+    },
+    {
+      "id": "02-048",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "變更使用與招牌營業項目關聯",
+      "title_en": "B158",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解變更使用與招牌營業項目關聯的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B158"
+    },
+    {
+      "id": "02-049",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "變更使用送件文件總覽",
+      "title_en": "B159",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解變更使用送件文件總覽的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B159"
+    },
+    {
+      "id": "02-050",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "變更使用章節總複習地圖",
+      "title_en": "B160",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解變更使用章節總複習地圖的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B160"
+    },
+    {
+      "id": "02-051",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "咖啡店改餐廳變更使用案例",
+      "title_en": "B161",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解咖啡店改餐廳變更使用案例的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B161"
+    },
+    {
+      "id": "02-052",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "倉庫改零售店變更使用案例",
+      "title_en": "B162",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解倉庫改零售店變更使用案例的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B162"
+    },
+    {
+      "id": "02-053",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "住宅改工作室變更使用案例",
+      "title_en": "B163",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解住宅改工作室變更使用案例的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B163"
+    },
+    {
+      "id": "02-054",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "辦公室改教室變更使用案例",
+      "title_en": "B164",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解辦公室改教室變更使用案例的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B164"
+    },
+    {
+      "id": "02-055",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "商場櫃位用途調整案例",
+      "title_en": "B165",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解商場櫃位用途調整案例的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B165"
+    },
+    {
+      "id": "02-056",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "健身教室用途判斷案例",
+      "title_en": "B166",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解健身教室用途判斷案例的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B166"
+    },
+    {
+      "id": "02-057",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "托嬰空間用途判斷案例",
+      "title_en": "B167",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解托嬰空間用途判斷案例的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B167"
+    },
+    {
+      "id": "02-058",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "短期住宿用途判斷案例",
+      "title_en": "B168",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解短期住宿用途判斷案例的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B168"
+    },
+    {
+      "id": "02-059",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "工廠附設辦公用途判斷",
+      "title_en": "B169",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解工廠附設辦公用途判斷的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B169"
+    },
+    {
+      "id": "02-060",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "展售中心用途判斷案例",
+      "title_en": "B170",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解展售中心用途判斷案例的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B170"
+    },
+    {
+      "id": "02-061",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "停車空間挪用風險案例",
+      "title_en": "B171",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解停車空間挪用風險案例的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B171"
+    },
+    {
+      "id": "02-062",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "地下室營業風險案例",
+      "title_en": "B172",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解地下室營業風險案例的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B172"
+    },
+    {
+      "id": "02-063",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "主從用途文件準備概念",
+      "title_en": "B173",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解主從用途文件準備概念的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B173"
+    },
+    {
+      "id": "02-064",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "多用途同層判斷示意",
+      "title_en": "B174",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解多用途同層判斷示意的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B174"
+    },
+    {
+      "id": "02-065",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "跨戶合併使用變更概念",
+      "title_en": "B175",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解跨戶合併使用變更概念的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B175"
+    },
+    {
+      "id": "02-066",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "分戶變更使用判斷概念",
+      "title_en": "B176",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解分戶變更使用判斷概念的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B176"
+    },
+    {
+      "id": "02-067",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "用途變更後公安申報銜接",
+      "title_en": "B177",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解用途變更後公安申報銜接的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B177"
+    },
+    {
+      "id": "02-068",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "變更使用補正流程概念",
+      "title_en": "B178",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解變更使用補正流程概念的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B178"
+    },
+    {
+      "id": "02-069",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "核准後維持一致管理",
+      "title_en": "B179",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解核准後維持一致管理的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B179"
+    },
+    {
+      "id": "02-070",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "變更使用最終總覽",
+      "title_en": "B180",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解變更使用最終總覽的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B180"
+    },
+    {
+      "id": "02-071",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "用途變更常見誤區總覽",
+      "title_en": "B181",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解用途變更常見誤區總覽的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B181"
+    },
+    {
+      "id": "02-072",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "營業前用途一致確認",
+      "title_en": "B182",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解營業前用途一致確認的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B182"
+    },
+    {
+      "id": "02-073",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "變更使用與室內裝修順序",
+      "title_en": "B183",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解變更使用與室內裝修順序的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B183"
+    },
+    {
+      "id": "02-074",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "用途類組資料保存概念",
+      "title_en": "B184",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解用途類組資料保存概念的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B184"
+    },
+    {
+      "id": "02-075",
+      "chapter": "02",
+      "article_no": "建築物使用類組及變更使用辦法",
+      "title_zh": "變更使用實務總整理",
+      "title_en": "B185",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解變更使用實務總整理的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B185"
+    },
+    {
+      "id": "05-001",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "公安申報週期管理概念",
+      "title_en": "B186",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解公安申報週期管理概念的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B186"
+    },
+    {
+      "id": "05-002",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "場所類組與申報頻率關聯",
+      "title_en": "B187",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解場所類組與申報頻率關聯的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B187"
+    },
+    {
+      "id": "05-003",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "公安申報資料保存概念",
+      "title_en": "B188",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解公安申報資料保存概念的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B188"
+    },
+    {
+      "id": "05-004",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "專業檢查人簽證責任概念",
+      "title_en": "B189",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解專業檢查人簽證責任概念的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B189"
+    },
+    {
+      "id": "05-005",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "所有權人與使用人申報協作",
+      "title_en": "B190",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解所有權人與使用人申報協作的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B190"
+    },
+    {
+      "id": "05-006",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "大樓管理中心與公安申報關係",
+      "title_en": "B191",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解大樓管理中心與公安申報關係的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B191"
+    },
+    {
+      "id": "05-007",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "商場公共區域公安檢查示意",
+      "title_en": "B192",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解商場公共區域公安檢查示意的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B192"
+    },
+    {
+      "id": "05-008",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "旅館公安申報重點示意",
+      "title_en": "B193",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解旅館公安申報重點示意的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B193"
+    },
+    {
+      "id": "05-009",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "餐飲場所公安申報重點示意",
+      "title_en": "B194",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解餐飲場所公安申報重點示意的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B194"
+    },
+    {
+      "id": "05-010",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "補習班公安申報重點示意",
+      "title_en": "B195",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解補習班公安申報重點示意的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B195"
+    },
+    {
+      "id": "05-011",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "老人照護場所公安申報重點",
+      "title_en": "B196",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解老人照護場所公安申報重點的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B196"
+    },
+    {
+      "id": "05-012",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "地下樓層公安檢查重點",
+      "title_en": "B197",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解地下樓層公安檢查重點的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B197"
+    },
+    {
+      "id": "05-013",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "公共樓梯間堆物缺失示意",
+      "title_en": "B198",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解公共樓梯間堆物缺失示意的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B198"
+    },
+    {
+      "id": "05-014",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "防火門閉鎖與自動關閉概念",
+      "title_en": "B199",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解防火門閉鎖與自動關閉概念的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B199"
+    },
+    {
+      "id": "05-015",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "緊急照明與出口標示檢查概念",
+      "title_en": "B200",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解緊急照明與出口標示檢查概念的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B200"
+    },
+    {
+      "id": "05-016",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "裝修材料不符公安缺失示意",
+      "title_en": "B201",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解裝修材料不符公安缺失示意的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B201"
+    },
+    {
+      "id": "05-017",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "改善完成照片紀錄概念",
+      "title_en": "B202",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解改善完成照片紀錄概念的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B202"
+    },
+    {
+      "id": "05-018",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "公安申報與使用執照關聯",
+      "title_en": "B203",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解公安申報與使用執照關聯的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B203"
+    },
+    {
+      "id": "05-019",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "公安申報與保險風險管理概念",
+      "title_en": "B204",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解公安申報與保險風險管理概念的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B204"
+    },
+    {
+      "id": "05-020",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "公安申報章節總複習地圖",
+      "title_en": "B205",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解公安申報章節總複習地圖的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B205"
+    },
+    {
+      "id": "05-021",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "百貨商場公安申報案例",
+      "title_en": "B206",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解百貨商場公安申報案例的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B206"
+    },
+    {
+      "id": "05-022",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "旅館定期申報案例",
+      "title_en": "B207",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解旅館定期申報案例的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B207"
+    },
+    {
+      "id": "05-023",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "補習班公安申報案例",
+      "title_en": "B208",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解補習班公安申報案例的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B208"
+    },
+    {
+      "id": "05-024",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "餐廳公安缺失案例",
+      "title_en": "B209",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解餐廳公安缺失案例的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B209"
+    },
+    {
+      "id": "05-025",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "醫療院所公安檢查案例",
+      "title_en": "B210",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解醫療院所公安檢查案例的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B210"
+    },
+    {
+      "id": "05-026",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "照護住宿公安申報案例",
+      "title_en": "B211",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解照護住宿公安申報案例的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B211"
+    },
+    {
+      "id": "05-027",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "地下街公安檢查案例",
+      "title_en": "B212",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解地下街公安檢查案例的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B212"
+    },
+    {
+      "id": "05-028",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "辦公大樓公共區域公安檢查",
+      "title_en": "B213",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解辦公大樓公共區域公安檢查的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B213"
+    },
+    {
+      "id": "05-029",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "集合住宅附屬商場公安申報",
+      "title_en": "B214",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解集合住宅附屬商場公安申報的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B214"
+    },
+    {
+      "id": "05-030",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "大型展場公安申報案例",
+      "title_en": "B215",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解大型展場公安申報案例的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B215"
+    },
+    {
+      "id": "05-031",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "防火門缺失改善案例",
+      "title_en": "B216",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解防火門缺失改善案例的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B216"
+    },
+    {
+      "id": "05-032",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "逃生通道改善案例",
+      "title_en": "B217",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解逃生通道改善案例的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B217"
+    },
+    {
+      "id": "05-033",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "材料不符改善案例",
+      "title_en": "B218",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解材料不符改善案例的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B218"
+    },
+    {
+      "id": "05-034",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "報告書附件保存案例",
+      "title_en": "B219",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解報告書附件保存案例的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B219"
+    },
+    {
+      "id": "05-035",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "專業機構委託申報案例",
+      "title_en": "B220",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解專業機構委託申報案例的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B220"
+    },
+    {
+      "id": "05-036",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "專業檢查人複查案例",
+      "title_en": "B221",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解專業檢查人複查案例的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B221"
+    },
+    {
+      "id": "05-037",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "申報逾期風險管理",
+      "title_en": "B222",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解申報逾期風險管理的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B222"
+    },
+    {
+      "id": "05-038",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "改善期限管理概念",
+      "title_en": "B223",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解改善期限管理概念的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B223"
+    },
+    {
+      "id": "05-039",
+      "chapter": "05",
+      "article_no": "建築物公共安全檢查簽證及申報辦法",
+      "title_zh": "年度安全盤點概念",
+      "title_en": "B224",
+      "key_visual": "3D法規圖解",
+      "summary": "圖解年度安全盤點概念的實務判斷重點，協助快速掌握法規流程與現場風險。",
+      "filename": "B224"
+    }
+  ]
+}

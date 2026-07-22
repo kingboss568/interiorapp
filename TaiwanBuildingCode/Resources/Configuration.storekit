@@ -1,0 +1,38 @@
+{
+  "identifier": "INTERIOR-RENOVATION-ILLUSTRATED-FULL-UNLOCK-STOREKIT",
+  "nonRenewingSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "390",
+      "familyShareable": true,
+      "internalID": "INTERIOR_RENOVATION_ILLUSTRATED_FULL_UNLOCK",
+      "localizations": [
+        {
+          "description": "解鎖室內裝修法規全圖解完整版，永久使用全部 224 張圖解、條文摘要、常用法條與題庫測驗。",
+          "displayName": "室內裝修法規全圖解 完整版",
+          "locale": "zh_TW"
+        },
+        {
+          "description": "Unlock all 224 Taiwan interior renovation law illustrations, summaries, quick references, and quiz questions. One-time purchase.",
+          "displayName": "Interior Renovation Law Illustrated Full Unlock",
+          "locale": "en_US"
+        }
+      ],
+      "productID": "com.taiwanarch.interiorrenovation.illustrated.full",
+      "referenceName": "Interior Renovation Law Illustrated Full Unlock",
+      "type": "NonConsumable"
+    }
+  ],
+  "settings": {
+    "_developerTeamID": "7H7ZUG2WX8",
+    "_failTransactionsEnabled": false,
+    "_locale": "zh_TW",
+    "_storefront": "TWN",
+    "_storeKitErrors": []
+  },
+  "subscriptionGroups": [],
+  "version": {
+    "major": 4,
+    "minor": 0
+  }
+}
