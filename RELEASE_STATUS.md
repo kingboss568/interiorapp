@@ -1,0 +1,25 @@
+# 室內裝修規則全圖解 Release Status
+
+Updated: 2026-07-22 Asia/Taipei
+
+- ASC app: `6777561090`
+- Bundle ID: `com.taiwanarch.interiorrenovation.illustrated`
+- Live baseline: `1.1 (3)` / build `VALID`
+- Update target: `1.2 (4)`
+- Account/team: `jushiung@gmail.com` / Yu Shiung Jiang (`7H7ZUG2WX8`)
+
+## Ready locally
+
+- 224/224 article records and HEIC assets matched.
+- `圖卡快覽` two-column gallery and six-tab navigation implemented.
+- 10 groups / 100 unique interactive tools implemented.
+- Xcode 27 beta Simulator build passed.
+- Fastlane metadata updated; local binary upload disabled.
+
+## Release gates
+
+- [ ] Push current source/privacy manifest to GitHub.
+- [ ] Create the Xcode Cloud product relationship and single `Archive - iOS` workflow.
+- [ ] Cloud build `4` succeeds and appears in ASC as `VALID`.
+- [ ] Capture/upload current 6 iPhone 6.9 + 6 iPad 13 screenshots.
+- [ ] Fastlane selects Cloud build `4`, submits update, and ASC shows `WAITING_FOR_REVIEW`.

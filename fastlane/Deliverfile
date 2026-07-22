@@ -1,5 +1,5 @@
 app_identifier ENV.fetch("APP_IDENTIFIER", "com.taiwanarch.interiorrenovation.illustrated")
-app_version ENV.fetch("APP_VERSION", "1.0")
+app_version ENV.fetch("APP_VERSION", "1.2")
 metadata_path "./fastlane/metadata"
 screenshots_path "./fastlane/screenshots"
 platform "ios"
@@ -12,7 +12,7 @@ app_review_information(
   last_name: "Jiang",
   phone_number: "+886952413678",
   email_address: "jushiung@gmail.com",
-  notes: "本 App 不需要測試帳號。請於解鎖頁測試 Apple 內購買流程；商品 ID：com.taiwanarch.interiorrenovation.illustrated.full。購買後可解鎖完整室內裝修法規圖解、條文出處、常用法條與題庫測驗。法規內容為輔助速查，正式申請、審查、施工與使用安全責任仍以主管機關最新公告、核准圖說、現場條件與專業人士判斷為準。"
+  notes: "本 App 不需要測試帳號。1.2 更新加入『圖卡快覽』Pinterest 式直式雙欄瀏覽，可持續滑動 224 張本機圖解；室內裝修專業工具擴充為 100 項，每項均可開啟案件清單、勾選進度、風險速算、紀錄與分享。請於解鎖頁測試 Apple 內購買流程，商品 ID：com.taiwanarch.interiorrenovation.illustrated.full。法規內容為輔助速查，正式申請、審查與施工仍以主管機關最新公告、核准圖說及專業人士判斷為準。"
 )
 submission_information({
   add_id_info_uses_idfa: false,
